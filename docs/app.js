@@ -6,7 +6,7 @@ const chart = el('chart');
 const chartContext = chart.getContext('2d');
 const stage = el('scene').parentElement;
 const degrees = new Intl.NumberFormat('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-const state = { day: localNow().day, minute: 540, live: false, playing: false, mode: 'full', angles: { ...INITIAL_ANGLES } };
+const state = { ...localNow(), live: true, playing: false, mode: 'full', angles: { ...INITIAL_ANGLES } };
 const eventKeys = ['sunrise', 'noon', 'sunset'];
 let world;
 let sun;
@@ -198,7 +198,7 @@ el('about').addEventListener('click', event => {
 });
 
 syncControls();
-refresh(185, true);
+refresh(1, true);
 new ResizeObserver(paintChart).observe(chart);
 setInterval(() => {
   const tick = performance.now();

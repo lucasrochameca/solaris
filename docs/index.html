@@ -57,21 +57,21 @@
           <div class="section-head time-head">
             <div><h2 id="time-title">Relógio solar</h2><p>Horário de Maringá</p></div>
             <div class="segments" aria-label="Modo do relógio">
-              <button type="button" id="manual" aria-pressed="true">Manual</button>
-              <button type="button" id="live" aria-pressed="false"><i aria-hidden="true"></i> Tempo real</button>
+              <button type="button" id="manual" aria-pressed="false">Manual</button>
+              <button type="button" id="live" aria-pressed="true"><i aria-hidden="true"></i> Tempo real</button>
             </div>
           </div>
           <div class="time-inputs">
             <div class="fields">
-              <label class="time-field"><span class="sr-only">Hora em Maringá</span><input type="time" id="time" value="09:00" required></label>
-              <label class="date-field"><span class="sr-only">Data em Maringá</span><input type="date" id="date" required min="1901-01-01" max="2099-12-31"></label>
+              <label class="time-field"><span class="sr-only">Hora em Maringá</span><input type="time" id="time" required disabled></label>
+              <label class="date-field"><span class="sr-only">Data em Maringá</span><input type="date" id="date" required min="1901-01-01" max="2099-12-31" disabled></label>
             </div>
             <button type="button" id="play" class="play" aria-pressed="false"><span aria-hidden="true">▶</span> Reproduzir dia</button>
           </div>
           <div class="chart-wrap">
             <canvas id="chart" aria-hidden="true"></canvas>
             <label class="sr-only" for="slider">Hora do dia</label>
-            <input type="range" id="slider" min="0" max="1439" step="1" value="540" aria-valuetext="09:00">
+            <input type="range" id="slider" min="0" max="1439" step="1" value="0" disabled>
           </div>
           <div class="hours" aria-hidden="true"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>23:59</span></div>
           <div class="events" aria-label="Eventos solares">

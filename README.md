@@ -20,7 +20,7 @@ Para hospedar o simulador, configure o GitHub Pages para publicar a pasta `/docs
 
 ## Simulação
 
-- O relógio manual aceita data e hora. O modo em tempo real usa o relógio do dispositivo convertido para UTC−3. Os cálculos usam as coordenadas −23,4037081°, −51,9822844°.
+- O simulador abre em Tempo real, com o relógio do dispositivo convertido para UTC−3. O modo Manual permite escolher a data e a hora. Os cálculos usam as coordenadas −23,4037081°, −51,9822844°.
 - O modo Arduino mantém a tolerância de 35, o passo de 1°, a posição inicial de 90°/45°, o intervalo de 100 ms em tempo real e os cursos de 0–180° e 0–90° do sketch. As leituras de A0 a A3 são simuladas.
 - O modo Base 360° usa a mesma comparação dos sensores com a base circular. Na montagem virtual, o comando de 90° da base corresponde ao norte. A inclinação indica a elevação da normal da placa.
 - A montagem revisada no Blender foi exportada em `docs/assets/cad/solaris-montado.glb`. O pivô da placa está centrado no pino reposicionado pelo usuário.
