@@ -1,5 +1,7 @@
 # Solaris — Rastreador solar 3D
 
+**[Abrir o Solaris no GitHub Pages](https://lucasrochameca.github.io/solaris/)**
+
 Simulador do projeto Solaris, do CEEP Maringá. O ambiente em blocos usa a geometria do protótipo montado no Blender, com dois eixos independentes.
 
 ## Equipe
